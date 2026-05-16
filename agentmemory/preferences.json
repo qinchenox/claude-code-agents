@@ -1,0 +1,5 @@
+{
+  "firstRunAt": "2026-05-16T10:00:00.000Z",
+  "agents": ["claude-code"],
+  "provider": "noop"
+}

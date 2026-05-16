@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx *)",
+      "Bash(claude --print \"/plugin marketplace add rohitg00/agentmemory\")",
+      "Bash(claude mcp *)",
+      "Bash(taskkill //F //IM git.exe)",
+      "Bash(rm -rf \"C:/Users/zero/.claude/plugins/marketplaces/rohitg00-agentmemory\")",
+      "Bash(mkdir -p \"C:/Users/zero/.claude/plugins/marketplaces\")",
+      "Bash(git clone *)",
+      "Bash(git config *)",
+      "Bash(GIT_SSH_COMMAND=\"false\" git -c url.\"https://github.com/\".insteadOf=\"git@github.com:\" clone \"https://github.com/rohitg00/agentmemory.git\" \"C:/Users/zero/.claude/plugins/marketplaces/rohitg00-agentmemory\")",
+      "Bash(GIT_CONFIG_GLOBAL=/dev/null git clone *)",
+      "Bash(npm install *)",
+      "Bash(gh repo *)",
+      "Bash(agentmemory *)",
+      "Bash(curl -s http://localhost:3111/health)",
+      "Bash(AGENTMEMORY_NONINTERACTIVE=1 agentmemory)",
+      "Bash(AGENTMEMORY_USE_DOCKER=1 agentmemory --verbose)",
+      "Bash(unzip -o __TRACKED_VAR__/.local/bin/iii.zip -d __TRACKED_VAR__/.local/bin/)",
+      "mcp__agentmemory__memory_save",
+      "Bash(cp -r ~/.claude/skills/* /tmp/claude-code-agents/skills/)",
+      "Bash(cp -r ~/.agents/skills/* /tmp/claude-code-agents/skills/)",
+      "Bash(cp ~/.claude/.mcp.json /tmp/claude-code-agents/config/mcp.json)",
+      "Bash(cp ~/.claude/settings.local.json /tmp/claude-code-agents/config/settings.local.json)"
+    ]
+  }
+}
